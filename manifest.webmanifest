@@ -1,0 +1,15 @@
+{
+  "name": "Razonamiento clínico",
+  "short_name": "Razonamiento",
+  "description": "Orienta hipótesis y pruebas con sus LR y la fuente de cada cifra. Fichas de pacientes en el dispositivo.",
+  "lang": "es",
+  "start_url": "razonamiento.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F5F2",
+  "theme_color": "#16171A",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
