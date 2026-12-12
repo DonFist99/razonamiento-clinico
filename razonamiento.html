@@ -1153,6 +1153,7 @@ function verPlan(f, z) {
           <div class="detalle-in"><p>${esc(e.what || "")}</p>${fichaEj([["Posición", e.pos], ["Pasos", e.pasos], ["Cómo", !e.pasos && e.how], ["En esta zona", e.zona], ["Qué notar", e.notar], ["Errores", e.errores], ["Dosis", e.dose || com.dose3], ["Irritable", e.hi], ["Progresar", e.prog], ["Simplificar", e.regr], ["Sin material", e.casa], ["Parar si", e.stop]])}
           ${e.ev ? `<p class="nota ev-ej">Técnica <span class="grado grado-${esc(e.ev.tecnica)}">${esc(e.ev.tecnica)}</span> · Dosis <span class="grado grado-${esc(e.ev.dosis)}">${esc(e.ev.dosis)}</span>${e.ev.f ? ` ${fuenteBtn(e.ev.f)}` : ""}${e.ev.nota ? ` · ${esc(e.ev.nota)}` : ""}</p>` : ""}
           <p class="pie-fuente">${fuenteBtn(it.f, it.txt)}</p></div></details>`; }).join("")}</div>
+        <p class="nota"><a href="https://cerebro-fisio.vercel.app/#/ejercicios/rutina?l=${encodeURIComponent(`${reg().region}:${h.id}`)}&f=${fase}" target="_blank" rel="noopener">Crear la rutina de esta fase (con tus vídeos) en Cerebro-fisio ↗</a></p>
         ${(() => {
           const adv = ph.adv || [], cf = z.criteriosFase || {};
           const hechos = adv.filter((_, idx) => cf[`${h.id}:${fase}:${idx}`]).length;
